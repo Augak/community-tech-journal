@@ -1,0 +1,19 @@
+project_id = "community-tech-backend"
+
+[api]
+enabled = true
+schemas = ["public", "graphql_public", "app_private"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[functions.apply]
+verify_jwt = false
+[functions.public-api]
+verify_jwt = false
+[functions.publisher]
+verify_jwt = false
+[functions.admin]
+verify_jwt = false
+
+[db.seed]
+enabled = false
