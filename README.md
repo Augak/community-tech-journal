@@ -22,7 +22,10 @@ Admin functionality is implemented as protected backend endpoints, but no admin 
 
 ## Run locally
 
+Three large source files are stored in a verified recovery bundle due to an upload limit. Restore them first as shown below. See [RESTORE-MISSING-SOURCES.md](RESTORE-MISSING-SOURCES.md).
+
 ```sh
+python3 restore_missing_sources.py
 corepack pnpm install --frozen-lockfile
 corepack pnpm run dev
 corepack pnpm run build
