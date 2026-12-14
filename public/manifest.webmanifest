@@ -1,0 +1,11 @@
+{
+  "name": "Common Ground — technology, by people",
+  "short_name": "Common Ground",
+  "description": "A community-maintained home for thoughtful technology writing and creative work.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f4f3ef",
+  "theme_color": "#f4f3ef",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
