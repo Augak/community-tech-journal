@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+  <title id="title">Common Ground banner</title>
+  <desc id="desc">An editorial line motif in Common Ground's ink, warm paper, and lime palette.</desc>
+  <rect width="1200" height="280" rx="28" fill="#f4f3ef"/>
+  <path d="M0 223h1200" stroke="#d9dcd5" stroke-width="2"/>
+  <path d="M72 62h496M72 83h348M72 104h430" stroke="#d9dcd5" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="946" cy="140" r="100" fill="#b8ec66"/>
+  <circle cx="946" cy="140" r="69" fill="none" stroke="#202723" stroke-width="2"/>
+  <g stroke="#202723" stroke-width="6" stroke-linecap="round">
+    <path d="M884 140h124M915 86l62 108M977 86l-62 108"/>
+  </g>
+  <circle cx="946" cy="140" r="7" fill="#f4f3ef"/>
+  <path d="M1092 74v132M1078 88h28M1078 192h28" stroke="#6c7470" stroke-width="2"/>
+  <g fill="#b8ec66">
+    <circle cx="656" cy="78" r="7"/><circle cx="682" cy="78" r="7"/><circle cx="708" cy="78" r="7"/>
+    <circle cx="656" cy="104" r="7"/><circle cx="682" cy="104" r="7"/><circle cx="708" cy="104" r="7"/>
+  </g>
+</svg>

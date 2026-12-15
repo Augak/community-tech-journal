@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="public/favicon.svg" width="48" alt="Common Ground mark">
+
 # Common Ground
 ### Technology, by people.
 
@@ -7,6 +9,10 @@ A community-maintained publication for thoughtful technology writing and useful 
 
 **Discover** · **Contribute** · **Publish** · **Build community**
 
+</div>
+
+<div align="center">
+<img src="docs/brand/common-ground-banner.svg" alt="Common Ground editorial banner in its ink, warm paper, and lime palette" width="100%">
 </div>
 
 ---
